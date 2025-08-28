@@ -1,0 +1,443 @@
+@import url(/assets/css/reset.css);
+
+@font-face {
+    font-family:luckiest;
+    src: url(/assets/fonts/LuckiestGuy-Regular.ttf);
+}
+
+@font-face {
+    font-family: open-sans;
+    src: url(/assets/fonts/OpenSans-VariableFont_wdth\,wght.ttf);
+}
+
+
+
+body {
+    display: grid;
+    grid-template-columns: auto;
+    grid-template-rows: 500px auto 150px;
+    grid-template-areas: "header" 
+                         "main"
+                         "footer" ;
+}
+
+header{
+    
+    grid-area: header;
+    background-image: url(/assets/images/Header-banner.svg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    min-height: 500px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+   
+}
+
+.header{
+    display: flex;
+    flex-direction: column; 
+    justify-content: center; 
+    align-items: center;     
+    min-height: 500px;           
+    text-align: center;      
+    gap: 20px;               
+    
+}
+
+.paragrafo-header{
+    width: 1000px;
+}
+
+.botoes{
+    display: flex;
+    gap: 20px;
+}
+
+header h1{
+    font-family: luckiest;
+    color: white;
+    text-align: center;  
+    font-weight: 400;   
+    font-size: 2.8rem; 
+}
+
+header p{
+    font-family: open-sans;
+    color: white;
+    font-size: 1.1rem;
+}
+
+
+#button-01{
+    border: none;
+    color: #23272A;
+    border-radius: 80px;
+    width: 200px;
+    font-family: open-sans, arial;
+    font-size: 1rem;
+    cursor: pointer;
+    padding: 10px;  
+
+}
+
+
+#button-02{
+    border: none;
+    color: #ffffff;
+    border-radius: 80px;
+    width: auto;
+    padding: 10px;
+    font-family: open-sans, arial;
+    font-size: 1rem; 
+    background-color: #23272A;
+    cursor: pointer;
+    
+}
+
+#button-01:hover{
+    background-color: #23272A;
+    color: white;
+}
+#button-02:hover{
+    background-color: #ffffff;
+    color:#23272A;
+}
+
+main{
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 1fr 1fr 1fr 2fr;
+    grid-template-areas: "section1"
+                         "section2"
+                         "section3"
+                         "section4";
+
+}
+
+.section-01{
+    grid-area: section1;
+    display: flex;
+    margin: auto;
+    
+}
+
+.section-01 .section-01-text{
+    vertical-align: center;
+    text-align: center;
+    width: 300px;
+    padding: 25px;
+    
+}
+
+.section-01 h2{
+    font-size: 2.3rem;
+    font-family: open-sans, arial;
+    font-weight: 800;
+    margin-bottom: 20px;
+    
+}
+
+.section-01 p{
+    font-size: 1rem;
+    font-family: open-sans, arial;
+    font-weight: 400;
+    
+}
+
+
+.section-02{
+    background-color: #F6F6F6;
+    grid-area: section2;
+    display: flex;                 
+    align-items: center;            
+    justify-content: center;        
+    gap: 50px;                      
+    padding: 50px 20px;     
+
+}
+
+.conteudo-total-section2{
+    display: flex;             
+    align-items: center;        
+    gap: 50px;                  
+    max-width: 800px;         
+    width: 100%;
+}
+
+.conteudo-section2{
+    display: flex;
+    flex-direction: column;
+    max-width: 400px;
+}
+
+.conteudo h2{
+    margin-bottom: 20px;
+}
+
+
+.section-02 figure {
+    flex-shrink: 0;                       
+}
+
+.section-02 img {
+    max-width: 570px;
+    height: auto; 
+}
+
+.section-02 h2{
+    font-size: 2.3rem;
+    font-family: open-sans, arial;
+    font-weight: 800;
+}
+
+.section-02 p{
+    font-size: 1rem;
+    font-family: open-sans, arial;
+    font-weight: 400;
+    padding-top: 10px;
+}
+
+
+.section-03{
+    grid-area: section3;
+    display: flex;
+    margin: auto;
+}
+.section-03 .conteudo-3{
+    vertical-align: center;
+    text-align: center;
+    width: 300px;
+    padding: 25px;
+    
+}
+
+.section-03 h2{
+    font-size: 2.3rem;
+    font-family: open-sans, arial;
+    font-weight: 800;
+    margin-bottom: 20px;
+    
+}
+
+.section-03 p{
+    font-size: 1rem;
+    font-family: open-sans, arial;
+    font-weight: 400;
+    padding-top: 10px;
+}
+
+
+.section-04{
+    grid-area: section4;
+    background-color: #F6F6F6;
+    align-items: center;
+    text-align: center;
+}
+
+.section-04 img{
+    max-width: 100%;
+    height: auto;
+}
+
+.section-04 h2{
+    font-family: luckiest;
+    color:black;
+    text-align: center;  
+    font-weight: 400;   
+    font-size: 2.8rem; 
+    margin-top: 25px;
+}
+
+.section-04 p{
+    font-size: 1.3rem;
+    font-family: open-sans, arial;
+    font-weight: 300;
+    padding-top: 20px;
+    
+}
+
+.section-04 .conteudo-paragrafo4{
+    width: 800px;
+    height: auto;
+    text-align: center;
+    margin: auto;
+}
+footer {
+    background-color: #23272A;
+    grid-area: footer;  
+    display: flex;
+    justify-content: center;  
+    align-items: center;      
+}
+
+footer p{
+    color: white;
+    font-family: open-sans;
+    font-weight: bold;
+    margin-left: 10px;
+}
+
+@media (max-width: 450px) {
+
+    body {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: auto auto 150px;
+    grid-template-areas: "header" 
+                         "main"
+                         "footer" ;
+}
+
+    header{
+    
+    grid-area: header;
+    background-image: url(/assets/images/Header-banner.svg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    min-height: 300px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+   
+}
+
+    .header h1{
+    font-size: 3rem;
+}
+
+    header p{
+    flex-wrap: wrap;
+    width: auto;
+    margin: auto;
+    padding: 30px;
+    font-size: 1.5rem;
+}
+
+
+    main{
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: auto auto auto auto;
+    grid-template-areas: "section1"
+                         "section2"
+                         "section3"
+                         "section4";
+
+}
+
+   
+
+    .botoes{
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    align-items: center;
+
+}
+
+    #button-01, #button-02{
+    width: auto;
+    height: auto;
+    font-size: 1.4rem;
+    padding: 13px;
+}
+   
+    .secoes{
+    display: flex;
+    flex-direction: column;
+}
+
+    .secoes img{
+    max-width: 100%;
+    height: auto;
+    }
+
+    .section-01{
+    justify-content: center;
+    align-items: center;
+}
+
+    .section-01 .section-01-text{
+    flex-wrap: wrap;
+    width: auto;
+
+}
+    .section-01 h2{
+    font-size: 2rem;
+}
+
+    .section-01 p{
+    font-size: 1.5rem;
+}
+
+    .section-02{
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+}
+
+
+    .section-02 h2{
+    font-size: 2rem;
+}
+
+    .section-02 p{
+    font-size: 1.5rem;
+}
+   
+    .section-03{
+    justify-content: center;
+    align-items: center;
+
+}
+
+    .section-03 h2{
+    font-size: 2rem;
+
+}
+    .section-03 p{
+    font-size: 1.5rem;
+}
+
+    .section-03 .conteudo-3{
+    flex-wrap: wrap;
+    width: auto;
+}
+
+    .section-04 {
+    justify-content: center;
+    align-items: center;
+}
+
+    .section-04 .conteudo-paragrafo4{
+    margin: 0;
+}   
+
+    .section-04 h2{
+    font-size: 3rem;
+}
+
+
+    .section-04 p{
+    font-size: 1.5rem;
+    margin-bottom: 30px;
+    margin-top: 20px;
+}
+
+
+    footer img{
+    width: 300px;
+
+    }
+    footer p{
+        font-size: 1.6rem;
+    }
+
+}
+  
